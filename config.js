@@ -1,1 +1,1 @@
-window.BUNKER_CFG={NAME:"BUNKER",TICKER:"BUNKER",CA:"",CHAIN:"solana",PAD:"pump.fun",X:"",BUY:"",CHART:""};
+window.BUNKER_CFG={NAME:"BUNKER",TICKER:"BUNKER",CA:"ERK9wtLBuYqixoGGX7T5NBWTxLJUWbKsqPf4XhNspump",CHAIN:"solana",PAD:"pump.fun",X:"https://x.com/bunkervaultsol",BUY:"https://pump.fun/coin/ERK9wtLBuYqixoGGX7T5NBWTxLJUWbKsqPf4XhNspump",CHART:"https://gmgn.ai/sol/token/ERK9wtLBuYqixoGGX7T5NBWTxLJUWbKsqPf4XhNspump"};
